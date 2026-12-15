@@ -20,7 +20,6 @@
     "@prisma/client": "^6.8.2",
     "@types/cors": "^2.8.18",
     "@types/node-cron": "^3.0.11",
-    "@types/ws": "^8.18.1",
     "bcryptjs": "^3.0.2",
     "cloudinary": "^2.6.1",
     "cors": "^2.8.5",
@@ -41,7 +40,6 @@
     "prisma": "^6.8.2",
     "puppeteer": "^24.14.0",
     "razorpay": "^2.9.6",
-    "ws": "^8.18.2",
     "xlsx": "^0.18.5"
   },
   "devDependencies": {

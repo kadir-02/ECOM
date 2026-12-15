@@ -1,5 +1,5 @@
 import prisma from '../db/prisma';
-import { notifyUpdate } from '../socket/websocket';
+// import { notifyUpdate } from '../socket/websocket';
 
 type NotificationType = 'ORDER' | 'ALERT' | 'SYSTEM';
 
@@ -16,14 +16,14 @@ export const sendNotification = async (
     },
   });
 
-  notifyUpdate(userId, {
-    type: 'NOTIFICATION',
-    data: {
-      message,
-      type, // ORDER | ALERT | SYSTEM
-      id: notification.id,
-      isRead: notification.isRead,
-      createdAt: notification.createdAt,
-    },
-  });
+  // notifyUpdate(userId, {
+  //   type: 'NOTIFICATION',
+  //   data: {
+  //     message,
+  //     type, // ORDER | ALERT | SYSTEM
+  //     id: notification.id,
+  //     isRead: notification.isRead,
+  //     createdAt: notification.createdAt,
+  //   },
+  // });
 };
