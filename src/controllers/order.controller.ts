@@ -312,9 +312,9 @@ if (paymentMethod.toUpperCase() === 'RAZORPAY') {
   order.payment?.method || 'N/A'
 );
 
-    await sendNotification(userId, `🎉 Your order #${order.id} has been created and status ${order.status}. Final amount: ₹${totalAmount}`, 'ORDER');
+    // await sendNotification(userId, `🎉 Your order #${order.id} has been created and status ${order.status}. Final amount: ₹${totalAmount}`, 'ORDER');
 
-    // await sendOrderStatusUpdateEmail(order.user.email, order.user.profile?.firstName || 'Customer', order.id, order.status);
+    await sendOrderStatusUpdateEmail(order.user.email, order.user.profile?.firstName || 'Customer', order.id, order.status);
 
   } catch (error) {
     console.error('Create order failed:', error);
@@ -339,11 +339,11 @@ export const updateOrderStatus = async (req: Request, res: Response) => {
       },
     });
 
-    await sendNotification(
-      order.userId,
-      `Your order #${order.id} status has been updated to ${order.status}. at ${dayjs().format('DD/MM/YYYY, hh:mmA')}`,
-      'ORDER'
-    );
+    // await sendNotification(
+    //   order.userId,
+    //   `Your order #${order.id} status has been updated to ${order.status}. at ${dayjs().format('DD/MM/YYYY, hh:mmA')}`,
+    //   'ORDER'
+    // );
 
     await sendOrderStatusUpdateEmail(
       order.user.email,

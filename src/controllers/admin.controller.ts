@@ -869,7 +869,7 @@ export const adminBroadcastNotification = async (req: Request, res: Response) =>
     select: { id: true },
   });
 
-  await Promise.all(users.map(user => sendNotification(user.id, message, type)));
+  // await Promise.all(users.map(user => sendNotification(user.id, message, type)));
 
   res.json({ message: 'Broadcast sent to all users' });
 };

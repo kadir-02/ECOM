@@ -72,11 +72,11 @@ export async function sendAbandonedCartReminders() {
 
       await sendAbandonedCartEmail(userEmail, products);
 
-      await sendNotification(
-        userId,
-        `🛒 Your cart is waiting! Enjoy ${setting.discount_to_be_given_in_percent}% off on your items!`,
-        NotificationType.SYSTEM
-      );
+      // await sendNotification(
+      //   userId,
+      //   `🛒 Your cart is waiting! Enjoy ${setting.discount_to_be_given_in_percent}% off on your items!`,
+      //   NotificationType.SYSTEM
+      // );
 
       await prisma.cart.update({
         where: { id: cart.id },
